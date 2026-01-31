@@ -1,0 +1,84 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Coal_Generator.name",
+    "Description": "server.items.Coal_Generator.description"
+  },
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Coal_Generator.png",
+  "Categories": [
+    "Machines"
+  ],
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Group": "Tech",
+    "DrawType": "Cube",
+    "Material": "Solid",
+    "Opacity": "Solid",
+    "Hardness": 3.5,
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {}
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Coal_Generator.png"
+      }
+    ],
+    "ParticleColor": "#555555",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Id": "coal_generator",
+      "EnergyCapacity": 10000,
+      "MaxEnergyExtract": 500,
+      "InventorySize": 2,
+      "FuelSlot": 0,
+      "FuelBurnTime": 200,
+      "EnergyProducedPerFuel": 1000,
+      "Definitions": {
+        "Idle": {
+          "InteractionHint": "interactionHints.open",
+          "Textures": [
+            {
+              "All": "BlockTextures/Coal_Generator.png"
+            }
+          ]
+        },
+        "Processing": {
+          "InteractionHint": "interactionHints.open",
+          "Light": {
+            "Color": "#F50",
+            "Intensity": 5
+          },
+          "Textures": [
+            {
+              "All": "BlockTextures/Coal_Generator.png"
+            }
+          ]
+        },
+        "NoFuel": {
+          "InteractionHint": "interactionHints.open",
+          "Textures": [
+            {
+              "All": "BlockTextures/Coal_Generator.png"
+            }
+          ]
+        }
+      }
+    },
+    "Interactions": {
+      "Use": "Open_Coal_Generator"
+    }
+  }
+}

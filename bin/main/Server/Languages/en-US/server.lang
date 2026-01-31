@@ -1,0 +1,10 @@
+items.Coal_Generator.name = Coal Generator
+items.Coal_Generator.description = Burns coal to generate EM energy
+
+items.Electric_Furnace.name = Electric Furnace
+items.Electric_Furnace.description = Smelts items using EM energy
+
+items.Copper_Cable.name = Copper Cable
+items.Copper_Cable.description = Transfers EM energy between machines
+
+itemcategory.machines = Machines

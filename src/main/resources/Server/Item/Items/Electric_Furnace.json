@@ -1,0 +1,102 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Electric_Furnace.name",
+    "Description": "server.items.Electric_Furnace.description"
+  },
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Electric_Furnace.png",
+  "Categories": [
+    "Machines"
+  ],
+  "IconProperties": {
+    "Scale": 1.0
+  },
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Group": "Tech",
+    "DrawType": "Model",
+    "Material": "Solid",
+    "Opacity": "Solid",
+    "Hardness": 3.5,
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {}
+    },
+    "CustomModel": "Blocks/Machines/Electric_Furnace.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Machines/Electric_Furnace.png",
+        "Weight": 1
+      }
+    ],
+    "VariantRotation": "NESW",
+    "ParticleColor": "#FFFFFF",
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Id": "electric_furnace",
+      "EnergyCapacity": 10000,
+      "MaxEnergyReceive": 500,
+      "InventorySize": 5,
+      "InputSlots": [0],
+      "OutputSlots": [1, 2, 3],
+      "DefaultProcessTime": 100,
+      "EnergyPerOperation": 500,
+      "Definitions": {
+        "Idle": {
+          "InteractionHint": "interactionHints.open",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Machines/Electric_Furnace.png",
+              "Weight": 1
+            }
+          ]
+        },
+        "Processing": {
+          "InteractionHint": "interactionHints.open",
+          "Light": {
+            "Color": "#FC6",
+            "Intensity": 3
+          },
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Machines/Electric_Furnace_On.png",
+              "Weight": 1
+            }
+          ],
+          "Particles": [
+            {
+              "SystemId": "Campfire_New_Cartoon",
+              "Scale": 0.5
+            }
+          ]
+        },
+        "NoEnergy": {
+          "InteractionHint": "interactionHints.open",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Machines/Electric_Furnace.png",
+              "Weight": 1
+            }
+          ]
+        },
+        "Completed": {
+          "InteractionHint": "interactionHints.open",
+          "Light": {
+            "Color": "#FC6",
+            "Intensity": 5
+          },
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Machines/Electric_Furnace.png",
+              "Weight": 1
+            }
+          ]
+        }
+      }
+    },
+    "Interactions": {
+      "Use": "Open_Electric_Furnace"
+    }
+  }
+}

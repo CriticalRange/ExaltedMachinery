@@ -1,0 +1,41 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Copper_Cable.name"
+  },
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Copper_Cable.png",
+  "Categories": [
+    "Machines"
+  ],
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Group": "Tech",
+    "DrawType": "Cube",
+    "Material": "Solid",
+    "Opacity": "Solid",
+    "Hardness": 1.0,
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {}
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Copper_Cable.png"
+      }
+    ],
+    "ParticleColor": "#b87333",
+    "BlockSoundSetId": "Stone"
+  }
+}

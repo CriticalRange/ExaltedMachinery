@@ -1,0 +1,133 @@
+// Electric Furnace Custom UI
+// Path: resources/Common/UI/Custom/Electric_Furnace.ui
+
+Group {
+  LayoutMode: Center;
+
+  Group #ElectricFurnacePanel {
+    Anchor: (Width: 176, Height: 200);
+    LayoutMode: Top;
+    Background: #1a1a1a;
+    Padding: (Full: 8);
+
+    // Title
+    Label #Title {
+      Style: (
+        FontSize: 16,
+        TextColor: #bfcdd5,
+        RenderBold: true,
+        HorizontalAlignment: Center
+      );
+      Text: "Electric Furnace";
+      Anchor: (Top: 0, Width: 160, Height: 20);
+    }
+
+    // Energy Display
+    Group #EnergyContainer {
+      Anchor: (Top: 4, Width: 160, Height: 30);
+      LayoutMode: Top;
+
+      Label #EnergyLabel {
+        Style: (
+          FontSize: 12,
+          TextColor: #93844c,
+          RenderBold: true
+        );
+        Text: "Energy: 0 / 10000";
+        Anchor: (Width: 160, Height: 14);
+      }
+
+      Group #EnergyBarBackground {
+        Anchor: (Top: 2, Left: 30, Width: 100, Height: 8);
+        Background: #333333;
+
+        Group #EnergyBarFill {
+          Anchor: (Width: 100, Height: 8);
+          Background: #fc6c22;
+        }
+      }
+    }
+
+    // Progress Bar
+    Group #ProgressContainer {
+      Anchor: (Top: 4, Left: 76, Width: 24, Height: 40);
+      LayoutMode: Top;
+
+      Group #ProgressBarBackground {
+        Anchor: (Width: 24, Height: 17);
+        Background: #333333;
+
+        Group #ProgressBarFill {
+          Anchor: (Width: 24, Height: 17);
+          Background: #ffffff;
+        }
+      }
+    }
+
+    // Item Grids
+    Group #InventoryContainer {
+      Anchor: (Top: 4, Width: 160, Height: 100);
+      LayoutMode: Left;
+
+      // Input Section
+      Group #InputSection {
+        Anchor: (Width: 50, Height: 100);
+        LayoutMode: Top;
+        Padding: (Right: 8);
+
+        Label #InputLabel {
+          Style: (
+            FontSize: 10,
+            TextColor: #bfcdd5,
+            RenderUppercase: true
+          );
+          Text: "INPUT";
+          Anchor: (Width: 50, Height: 12);
+        }
+
+        ItemGrid #InputItemGrid {
+          Anchor: (Top: 2, Width: 50, Height: 50);
+          SlotSize: 18;
+          SlotsPerRow: 3;
+          SlotPadding: 2;
+          Background: #2a2a2a;
+        }
+      }
+
+      // Output Section
+      Group #OutputSection {
+        Anchor: (Width: 110, Height: 100);
+        LayoutMode: Top;
+
+        Label #OutputLabel {
+          Style: (
+            FontSize: 10,
+            TextColor: #bfcdd5,
+            RenderUppercase: true
+          );
+          Text: "OUTPUT";
+          Anchor: (Width: 110, Height: 12);
+        }
+
+        ItemGrid #OutputItemGrid {
+          Anchor: (Top: 2, Width: 110, Height: 90);
+          SlotSize: 18;
+          SlotsPerRow: 6;
+          SlotPadding: 2;
+          Background: #2a2a2a;
+        }
+      }
+    }
+
+    // Status Label
+    Label #StatusLabel {
+      Style: (
+        FontSize: 10,
+        TextColor: #888888,
+        HorizontalAlignment: Center
+      );
+      Text: "Idle";
+      Anchor: (Top: 4, Width: 160, Height: 12);
+    }
+  }
+}
